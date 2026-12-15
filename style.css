@@ -1,0 +1,89 @@
+/* Ezbon Wikipedia - Light Blue and White Theme */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4faff;
+    color: #263746;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #d9efff;
+    color: #174d73;
+    padding: 28px 20px;
+    text-align: center;
+    border-bottom: 3px solid #9bd3f5;
+}
+
+h1, h2, h3 {
+    color: #17618f;
+}
+
+main, section, article {
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 22px;
+    background-color: #ffffff;
+    border: 1px solid #d5eaf8;
+    border-radius: 8px;
+}
+
+p {
+    margin: 12px 0;
+}
+
+a {
+    color: #0877bd;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #ffffff;
+}
+
+th, td {
+    border: 1px solid #9bcce9;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #d9efff;
+    color: #174d73;
+}
+
+tr:nth-child(even) {
+    background-color: #f1f8fd;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 18px;
+    text-align: center;
+    background-color: #d9efff;
+    color: #174d73;
+    border-top: 1px solid #9bd3f5;
+}
+
+@media (max-width: 600px) {
+    main, section, article {
+        margin: 12px;
+        padding: 14px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
